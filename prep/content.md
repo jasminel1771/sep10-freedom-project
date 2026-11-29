@@ -30,8 +30,34 @@ Topic: **Violin**
 
 
 
-
-
 ## Part B: Possible future technology
-* Idea
-  * Detail
+* Adjustable Sound Violin
+  * Purpose: Allows violinists to customize their instruments' sound without needing to buy multiple violins
+  * How it works: The inside of the violin contains small movable panels that change how sound vibrations travel through the instrument
+  * Technology: Uses miniature motors, sound sensors, and a small computer
+  * Controls: Has a small control panel that allows players to choose different sound settings
+  * Sound settings: Players can select warmer, brighter, deeper, or softer sounds
+  * Automatic adjustments: The violin analyzes the sound it produces and moves its internal panels to reach the selected sound
+  * Power source: Uses a rechargeable battery
+  * Future improvements: AI could learn the player's preferences and automatically adjust the violin depending on the music being  played
+ 
+* Climate-Adaptive Violin Bow
+   * Purpose: Helps violinists maintain consistent bow tension in different environments
+   * How it works: Tiny sensors inside the bow measure temperature, humidity, and changes in hair tension
+   * Technology: Uses environmental sensors, a small motor, and a rechargeable battery
+   * Controls: Players can choose their preferred tension settings through a small app
+   * Automatic adjustment: A miniature motor adjusts the bow's tension when necessary
+   * Notifications: Sends an alert to a connected phone if the bow needs maintenance 
+   * Protection: Prevents the bow from staying at an unsuitable tension when environmental conditions change
+   * Future improvements: The bow could learn the player's preferred tension and automatically return to those settings
+   
+ * Violin Safety Monitor
+   * Purpose: Helps violinists protect their instruments and recognize damage early
+   * How it works: Tint sensors placed inside the violin monitor its wooden body and detect unusual structural changes
+   * Technology: Uses vibration sensors, temperature sensors, and a miniature computer
+   * Damage detection: Identifies possible cracks, loose joints, and unusual changes in vibration
+   * Monitoring: Tracks temperature and humidity to help prevent damage caused by poor conditions
+   * Visual reports: An app displays the violin's condition and highlights areas that may need inspection
+   * Notifications: Sends warnings to a connected phone when it detects something strange
+   * Future improvements: AI could compare previous measurements to recognize gradual changes in the violin's condition
+     
