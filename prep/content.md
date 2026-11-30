@@ -53,7 +53,7 @@ Topic: **Violin**
    
  * **Violin Safety Monitor**
    * Purpose: Helps violinists protect their instruments and recognize damage early
-   * How it works: Tint sensors placed inside the violin monitor its wooden body and detect unusual structural changes
+   * How it works: Tiny sensors placed inside the violin monitor its wooden body and detect unusual structural changes
    * Technology: Uses vibration sensors, temperature sensors, and a miniature computer
    * Damage detection: Identifies possible cracks, loose joints, and unusual changes in vibration
    * Monitoring: Tracks temperature and humidity to help prevent damage caused by poor conditions
