@@ -31,7 +31,7 @@ Topic: **Violin**
 
 
 ## Part B: Possible future technology
-* Adjustable Sound Violin
+* **Adjustable Sound Violin**
   * Purpose: Allows violinists to customize their instruments' sound without needing to buy multiple violins
   * How it works: The inside of the violin contains small movable panels that change how sound vibrations travel through the instrument
   * Technology: Uses miniature motors, sound sensors, and a small computer
@@ -41,7 +41,7 @@ Topic: **Violin**
   * Power source: Uses a rechargeable battery
   * Future improvements: AI could learn the player's preferences and automatically adjust the violin depending on the music being  played
  
-* Climate-Adaptive Violin Bow
+* **Climate-Adaptive Violin Bow**
    * Purpose: Helps violinists maintain consistent bow tension in different environments
    * How it works: Tiny sensors inside the bow measure temperature, humidity, and changes in hair tension
    * Technology: Uses environmental sensors, a small motor, and a rechargeable battery
@@ -51,7 +51,7 @@ Topic: **Violin**
    * Protection: Prevents the bow from staying at an unsuitable tension when environmental conditions change
    * Future improvements: The bow could learn the player's preferred tension and automatically return to those settings
    
- * Violin Safety Monitor
+ * **Violin Safety Monitor**
    * Purpose: Helps violinists protect their instruments and recognize damage early
    * How it works: Tint sensors placed inside the violin monitor its wooden body and detect unusual structural changes
    * Technology: Uses vibration sensors, temperature sensors, and a miniature computer
