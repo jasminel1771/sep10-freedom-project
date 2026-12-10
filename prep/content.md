@@ -5,7 +5,7 @@ Topic: **Violin**
 * The violin is a string instrument that is known for its high-pitched sound and ability to produce a wide range of musical tones. A violin has four strings, which are tuned to G, D, A, and E. It is played by moving a bow across the strings while pressing them down with fingers to create different notes.
 * Technology has changed how violinists practice and perform through tools such as digital tuners, metronomes, recording software, and electric violins, which help musicians improve their skills and experiment with different sounds.
 
-## Part A: Existing technology
+## Present-Day Violin Innovations
 ### Categories
 #### Least Complex
 * Violin software and apps
@@ -28,9 +28,7 @@ Topic: **Violin**
   * [VAIolin IMG](https://www.cs.umd.edu/sites/default/files/images/article/2024/DALL%C2%B7E%202024-04-26%2014.57.27%20-%20A%20conceptual%20visualization%20for%20a%20violin%20teaching%20app%20interface%20that%20uses%20a%20webcam%20to%20analyze%20musical%20performances.%20The%20screen%20displays%20a%20live%20video%20fe.png)
   * [Glasser/Voltatron Electric Violin IMG](https://electricviolinshop.com/products/volta-glassertron-glv-aex4-white-4-string-carbon-composite-hybrid-electric-violin-with-leds?srsltid=AYCX9vJdkTwyaLcYOAj7IryTjsXo0yLfyapQRW1zDqUGVITmri0ymsEy)
 
-
-
-## Part B: Possible future technology
+## Future Violin Possibilites
 * **Adjustable Sound Violin**
   * Purpose: Allows violinists to customize their instruments' sound without needing to buy multiple violins
   * How it works: The inside of the violin contains small movable panels that change how sound vibrations travel through the instrument
