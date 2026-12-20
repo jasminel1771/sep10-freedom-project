@@ -23,6 +23,13 @@ I am currently working on brainstorming and finalizing the content for my projec
 ## Skills
 Two skills I developed during this blog was _logical reasoning_ and _creativity._
 
+#### Logical Reasoning
+Logical reasoning was important when developing my future invention ideas. I had to think about what problems each invention would solve, what components it would need, and how it could realistically function. I also considered how to organize my research so the information would be easy for visitors to follow.
+
+#### Creativity
+Creativity helped me come up with new possibilities for violin technology. I explored ideas beyond the features that already exist and imagined ways to improve sound customization, bow tension, and instrument protection. This allowed me to develop three different concepts for the future of violin technology.
+
+
 
 
 
