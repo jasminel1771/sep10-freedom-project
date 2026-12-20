@@ -29,6 +29,8 @@ Logical reasoning was important when developing my future invention ideas. I had
 #### Creativity
 Creativity helped me come up with new possibilities for violin technology. I explored ideas beyond the features that already exist and imagined ways to improve sound customization, bow tension, and instrument protection. This allowed me to develop three different concepts for the future of violin technology.
 
+## Next Steps
+My next steps is to learn more about creating and building websites. 
 
 
 
