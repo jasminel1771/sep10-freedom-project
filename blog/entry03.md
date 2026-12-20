@@ -14,6 +14,9 @@ Along with developing my own ideas, I organized my research on technology that a
 
 _Note: Part A is changed to **Present-Day Innovations** and Part B is changed to **Future Violin Possibilities.**_
 
+## Sources
+During this stage, I used different sources to research existing violin technology and develop ideas for future innovations. I mainly focused on finding information directly from the websites of the products and applications I included in Part A. These sources helped me understand what each technology does, how it works, and what purpose it serves for violinists. For my present-day innovations, I used the official websites for Trebella, Metronaut, Matter Squared ASR, Xvive U9, and Glasser/Voltatron. I also added specific images to make the information on my website more engaging and easier to recognize. I kept the links connected to their corresponding technologies so readers could access the original sources. For Part B, I used my existing research and knowledge of violin technology to brainstorm possible future inventions. I compared my ideas with features that are already available to make sure I was exploring different possibilities instead of simply repeating existing products. 
+
 
 
 
