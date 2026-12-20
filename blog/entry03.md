@@ -10,7 +10,8 @@ The **Climate-Adaptive Violin Bow** would help maintain consistent bow tension w
 
 The **Violin Safety Monitor** would focus on protecting the instrument from damage. Small sensors would monitor changes in the violin’s structure, temperature, and humidity. If the sensors detected unusual changes, an app could notify the owner so they could inspect the instrument before the problem became worse.
 
-Along with developing my own ideas, I organized my research on technology that already exists. I separated the information into two categories, software and hardware. For software, I included Trebella⁠ and Metronaut Sheet Music⁠. For hardware, I included the Matter Squared ASR Smart Violin Shoulder Rest⁠￼, the Xvive U9 Wireless Violin System⁠￼, and the Glasser/Voltatron Electric Violin⁠￼.
+  Along with developing my own ideas, I organized my research on technology that already exists. I separated the information into two categories, software and hardware. For software, I included Trebella⁠ and Metronaut Sheet Music⁠ ([Trebella IMG](https://trebel.la/images/logo-d7ad948ca20a0d5f29e42de2d003bbbd.png?vsn=d) [Metronaut IMG](https://www.selmer.fr/cdn/shop/articles/NL_Metronaut_1_030884fa-90fc-4ce3-84d8-4d6743b18853.png?v=175086479]
+ For hardware, I included the Matter Squared ASR Smart Violin Shoulder Rest⁠￼, the Xvive U9 Wireless Violin System⁠￼, and the Glasser/Voltatron Electric Violin⁠￼.
 
 [Previous](entry02.md) | [Next](entry04.md)
 
