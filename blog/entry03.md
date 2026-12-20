@@ -12,7 +12,7 @@ The **Violin Safety Monitor** would focus on protecting the instrument from dama
 
 Along with developing my own ideas, I organized my research on technology that already exists. I separated the information into two categories, software and hardware. For software, I included [Trebella](https://trebel.la/) ([Trebella IMG](https://trebel.la/images/logo-d7ad948ca20a0d5f29e42de2d003bbbd.png?vsn=d)) and [Metronaut Sheet Music](https://metronautapp.com/) ([Metronaut IMG](https://www.selmer.fr/cdn/shop/articles/NL_Metronaut_1_030884fa-90fc-4ce3-84d8-4d6743b18853.png?v=1750864793)). For hardware, I included [Matter Squared ASR: Smart Violin Shoulder Rest](https://mattersquared.com/products/asr-founders-edition) ([Matter Squared ASR IMG](https://mattersquared.com/cdn/shop/files/Product_Vert_App.jpg?v=1778278709&width=1445)), the [Xvive U9 Wireless Violin System](https://xvive.com/audio/product/u9-violin-wireless-system/) ([Xvive U9 Wireless Violin System IMG](https://www.adorama.com/images/Large/XVU9.JPG)), and the [Glasser/Voltatron Electric Violin](https://electricviolinshop.com/products/volta-glassertron-glv-aex4-white-4-string-carbon-composite-hybrid-electric-violin-with-leds?srsltid=AYCX9vLS5yL94qqSHRG3lP_s8gHqfnHSj2N4bmRiRSebRyy5ZQ8iDbkB) ([Glasser/Voltatron Electric Violin IMG](https://electricviolinshop.com/products/volta-glassertron-glv-aex4-white-4-string-carbon-composite-hybrid-electric-violin-with-leds?srsltid=AYCX9vJdkTwyaLcYOAj7IryTjsXo0yLfyapQRW1zDqUGVITmri0ymsEy)).
 
-_Note: Part A is changed to **Present-Day Innovations** and Part B was changed to **Future Violin Possibilities.**_
+_Note: Part A is changed to **Present-Day Innovations** and Part B is changed to **Future Violin Possibilities.**_
 
 
 
